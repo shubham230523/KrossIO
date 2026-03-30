@@ -1,0 +1,13 @@
+/local.properties
+/.gradle/
+/.idea/
+/commonMain/build/
+/commonMain/.gradle/
+/build/
+/KcrossIO/build/
+/TestFiles/Work/
+*.iml
+/KcrossIO/secring.gpg
+/gradle/.idea/
+/.kotlin/
+/KcrossIO/.gradle/gradle.properties
